@@ -1,32 +1,33 @@
 # EventWise – Event Budget Manager
 
-## Project Description
+## Overview
 
-EventWise is a web application designed to help users plan and manage events such as weddings, birthdays, and conferences by tracking budgets, expenses, guests, and vendors.
+EventWise is a web application designed to help users plan and manage events such as weddings, birthdays, and conferences.
+The system allows users to track budgets, manage guests and vendors, record expenses, and visualize event statistics through a dashboard.
 
-The application provides a centralized dashboard where users can monitor event progress, manage payments, and analyze spending in real time.
+The goal of the project is to simplify event planning by providing a single platform where all event information is organized and easily accessible.
 
 ---
 
-## Features
+## Main Features
 
-* Event creation (name, date, location, total budget)
-* Budget tracking
-* Expense management
+* Event creation and management
 * Guest list management
 * Vendor management
-* Dashboard with statistics and charts
-* Budget comparison and remaining balance calculation
+* Expense tracking
+* Budget calculation and comparison
+* Dashboard with charts and statistics
+* Guest attendance tracking
 
 ---
 
-## Tech Stack
+## Technology Stack
 
 ### Frontend
 
 * React / Next.js
 * TailwindCSS
-* Recharts (data visualization)
+* Recharts or Chart.js
 
 ### Backend
 
@@ -52,10 +53,13 @@ The application provides a centralized dashboard where users can monitor event p
 ```
 EventWise
 │
-├── client/      # Frontend application
-├── server/      # Backend API
-├── database/    # Database schema and queries
-└── docs/        # Project documentation
+├── client/       # Frontend application
+├── server/       # Backend API
+├── database/     # Database schema
+├── docs/         # Project documentation
+│
+├── README.md
+└── package.json
 ```
 
 ---
@@ -68,6 +72,8 @@ EventWise
 
 ---
 
-## Status
+## Project Status
 
 Project initialized – development starting.
+
+The repository currently contains the initial project setup and documentation. Development will continue with API implementation, frontend interface, and database integration.
